@@ -1,4 +1,4 @@
-# agent.py - Agente principal (sin emojis)
+# agent.py 
 import google.generativeai as genai
 from tools import TOOLS
 
