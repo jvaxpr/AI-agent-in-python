@@ -1,0 +1,32 @@
+# Python
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+*.so
+
+# Entornos virtuales
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos personales
+*.log
+*.sqlite3
+*.db
